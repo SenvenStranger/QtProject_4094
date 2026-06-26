@@ -1,0 +1,86 @@
+# ======================
+# Qt Creator
+# ======================
+*.user
+*.user.*
+*.autosave
+.qmake.stash
+
+# ======================
+# CMake build files
+# ======================
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ======================
+# Visual Studio / MinGW / MSVC
+# ======================
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+Debug/
+Release/
+x64/
+x86/
+Win32/
+
+# ======================
+# Compile outputs
+# ======================
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# ======================
+# Qt generated files
+# ======================
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# ======================
+# Python cache
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+
+# ======================
+# System files
+# ======================
+.DS_Store
+Thumbs.db
+
+# Datasets
+data/datasets/
+
+# Training outputs
+runs/
+outputs/
+weights/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Qt/CMake build
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Debug/
+Release/
+*.user
+*.user.*

@@ -1,0 +1,11 @@
+# 电子元件检测数据集配置
+path: F:/Qt_20260403/data
+train: train/images
+val: valid/images
+
+names:
+  0: resistor
+  1: capacitor
+  2: led
+  3: ic
+  4: diode

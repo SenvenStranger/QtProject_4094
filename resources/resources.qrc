@@ -1,0 +1,12 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>qss/dark.qss</file>
+    <file>icons/logo.png</file>
+    <file>icons/autolabel.png</file>
+    <file>icons/edit.png</file>
+    <file>icons/manage.png</file>
+    <file>icons/train.png</file>
+    <file>icons/inference.png</file>
+  </qresource>
+</RCC>
